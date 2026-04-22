@@ -1,0 +1,6 @@
+*.env
+*.sqlite3
+__pycache__/
+data/*.json
+data/chroma_db_local/*
+logs/
