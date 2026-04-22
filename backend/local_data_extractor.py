@@ -56,7 +56,7 @@ def extract_reviews_for_business(business_id: str, max_reviews: int = 100):
 if __name__ == "__main__":
     # Note: You have to pick a restaurant that actually exists in the Yelp dataset!
     # For example, "Starbucks" or a specific local spot in the dataset's cities.
-    target_restaurant = "Starbucks" 
+    target_restaurant = "Abby Rappoport" 
     
     target_id = find_business_id(target_restaurant)
     
